@@ -1,0 +1,17 @@
+{
+  "id": "uuid",
+  "title": "Spacious Single Room near Ardhi University",
+  "description": "Fully furnished, Wi-Fi, 5 min walk to campus.",
+  "location": {
+    "address": "Mikocheni B, Dar es Salaam",
+    "lat": -6.7798,
+    "lng": 39.1783
+  },
+  "price_per_month": 80000,
+  "amenities": ["Wi-Fi", "Water", "Electricity", "Parking"],
+  "images": ["img1.jpg", "img2.jpg"],
+  "distance_from_main_road": "200m",
+  "landlord_id": "uuid",
+  "is_available": true,
+  "created_at": "2025-07-07T09:00:00Z"
+}
